@@ -37,7 +37,11 @@
     <img src="https://raw.githubusercontent.com/sqwuzze/sqwuzze/main/assets/chatgpt-light.svg" height="40" alt="chatgpt logo" />
   </picture>
   <img width="12" />
-  <img src="https://cdn.simpleicons.org/claude" height="40" alt="claude logo" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sqwuzze/sqwuzze/main/assets/codex-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sqwuzze/sqwuzze/main/assets/codex-light.svg" />
+    <img src="https://raw.githubusercontent.com/sqwuzze/sqwuzze/main/assets/codex-light.svg" height="40" alt="codex logo" />
+  </picture>
 </div>
 
 ###
